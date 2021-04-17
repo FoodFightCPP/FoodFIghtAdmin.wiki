@@ -9,7 +9,7 @@ Please follow the links below to view topics.
 
 - [Technologies](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Technologies)
 - Purpose
-- Login
+- [Login](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Logging-in)
 - Manage Admin Profile
 - Using the Dashboard
 - Navigation Dashboard
