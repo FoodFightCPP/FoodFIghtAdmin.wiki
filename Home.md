@@ -1,6 +1,6 @@
-Welcome to the FoodFight Admin wiki!
+# Welcome to the FoodFight Admin Web App wiki!
+
 ![](https://github.com/FoodFightCPP/FoodFIghtAdmin/blob/master/wwwroot/lib/yellredlogo.png?raw=true)
-# FoodFight Web App
 
 ## Overview:
 
