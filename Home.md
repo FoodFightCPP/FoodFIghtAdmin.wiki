@@ -11,7 +11,7 @@ Please follow the links below to view topics.
 - [Purpose](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Purpose)
 - [Login](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Logging-in)
 - [Manage Admin Profile](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Managing-Admin-Profile)
-- Using the Dashboard
+- [Using the Dashboard](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Using-the-Dashboard)
 - Navigation Dashboard
 - Removed Features
 - [Future releases](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Future-Releases)
