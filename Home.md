@@ -14,4 +14,4 @@ Please follow the links below to view topics.
 - Using the Dashboard
 - Navigation Dashboard
 - Removed Features
-- Future releases
+- [Future releases](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Future-Releases)
