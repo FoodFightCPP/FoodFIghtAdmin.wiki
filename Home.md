@@ -7,7 +7,7 @@ Welcome to the FoodFight Admin wiki!
 This is the administrative and back-end web app for interacting with the database and users in the FoodFight mobile app.
 Please follow the links below to view topics.
 
-- Technologies
+- [Technologies](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Technologies)
 - Purpose
 - Login
 - Manage Admin Profile
