@@ -1,0 +1,17 @@
+Welcome to the FoodFight Admin wiki!
+
+# FoodFight Web App
+
+## Overview:
+
+This is the administrative and back-end web app for interacting with the database and users in the FoodFight mobile app.
+Please follow the links below to view topics.
+
+- Technologies
+- Purpose
+- Login
+- Manage Admin Profile
+- Using the Dashboard
+- Navigation Dashboard
+- Removed Features
+- Future releases
