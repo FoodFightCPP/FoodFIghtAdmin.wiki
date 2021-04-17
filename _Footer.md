@@ -1,0 +1,1 @@
+Copyright FoodFightCPP 2021
