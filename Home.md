@@ -8,7 +8,7 @@ This is the administrative and back-end web app for interacting with the databas
 Please follow the links below to view topics.
 
 - [Technologies](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Technologies)
-- Purpose
+- [Purpose](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Purpose)
 - [Login](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Logging-in)
 - Manage Admin Profile
 - Using the Dashboard
