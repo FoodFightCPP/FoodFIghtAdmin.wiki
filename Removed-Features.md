@@ -19,7 +19,7 @@ The following were kept in the project scope, but not used because they are the 
 
 ### Blocked Users, Blocked Restaurants, Favorite Restaurants, Settings, User Settings.
 
-Please see future releases for more information.
+Please see [future releases](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Future-Releases) for more information.
 
 ### Accepted Restaurants and Rejected Restaurants
 
