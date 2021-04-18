@@ -4,7 +4,7 @@ These features were removed due to the scope of the project and time constraints
 
 ## What was removed
 
-The following features were only removed because the Web Application doesn't incorporate them to create data to view in the database.
+The following features were only removed because the Mobile Application doesn't incorporate them to create data to view in the database yet.
 
 - Blocked Users
 - Blocked Restaurants
