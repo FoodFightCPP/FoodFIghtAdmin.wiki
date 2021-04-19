@@ -1,3 +1,5 @@
+[Home](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki)
+
 [Technologies](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Technologies)
 
 [Purpose](https://github.com/FoodFightCPP/FoodFIghtAdmin/wiki/Purpose)
